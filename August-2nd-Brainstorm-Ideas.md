@@ -34,5 +34,5 @@
 -Drugs as Powerups
 -Super Thin Plot / Meet the president, Robbie Raygun
 **-DRUGGED UP ASSASSINATION**
-_a.k.a Genecide_
+_a.k.a Genocide_
 
