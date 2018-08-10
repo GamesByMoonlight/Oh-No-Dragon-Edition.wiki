@@ -10,6 +10,6 @@ Fire - Red
 Forward - Breathe Flame
 Back - Fire "boost"
 
-Water - Blue
+Ice - Blue
 Forward - Ice Breath
-Back - Wave
+Back - Ice Wall
