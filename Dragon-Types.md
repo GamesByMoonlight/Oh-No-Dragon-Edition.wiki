@@ -11,5 +11,5 @@ Forward - Breathe Flame
 Back - Fire "boost"
 
 Water - Blue
-Forward - Swim
+Forward - Ice Breath
 Back - Wave
