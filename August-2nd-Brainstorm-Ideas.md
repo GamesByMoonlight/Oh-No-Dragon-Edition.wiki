@@ -36,3 +36,11 @@
 **-DRUGGED UP ASSASSINATION**
 _a.k.a Genocide_
 
+
+
+Ideas from meeting 2:
+SONUS
+Pandora's Lunchbox
+Oh No, Dragon Edition
+Youkai Garden
+What did you touch?!
