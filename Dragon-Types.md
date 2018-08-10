@@ -12,4 +12,4 @@ Back - Fire "boost"
 
 Ice - Blue
 Forward - Ice Breath
-Back - Ice Wall
+Back - Blizzard
