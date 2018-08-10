@@ -39,7 +39,7 @@
 
 
 Ideas from meeting 2:
-* SONUS
+* SONUS - Pinging things with Sonar. 
 * Pandora's Lunchbox
 * Oh No, Dragon Edition
 * Youkai Garden
