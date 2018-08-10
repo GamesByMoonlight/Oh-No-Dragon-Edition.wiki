@@ -4,12 +4,12 @@ Back - Boulder
 
 Air - Yellow
 Forward - Fly
-Back - Force Fart
+Back - Force Field
 
 Fire - Red
 Forward - Breathe Flame
-Back - Regular fire fart
+Back - Fire "boost"
 
 Water - Blue
 Forward - Swim
-Back - Oh no!
+Back - Wave
